@@ -168,9 +168,11 @@ The application uses **Socket.IO** to synchronize data across all connected clie
 
 **Shreyansh Gupta**
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/Shreyansh2k23/
 
-LinkedIn: https://linkedin.com/in/yourprofile
+LinkedIn: https://www.linkedin.com/in/shreyanshgupta820/
+
+Deployed Link : https://dish-web-app-rosy.vercel.app/
 
 ---
 
