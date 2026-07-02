@@ -2,8 +2,9 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import { io } from "socket.io-client";
 import DishCard from "../components/DishCard";
+const backendUrl = import.meta.env.VITE_BACKEND_URL;
 
-const socket = io(process.env.BACKEND_URL); // Replace with your backend URL
+const socket = io(backendUrl); // Replace with your backend URL
 
 function Dashboard() {
   const [dishes, setDishes] = useState([]);
@@ -11,7 +12,7 @@ function Dashboard() {
 
   const fetchDishes = async () => {
     try {
-      const res = await axios.get(`${process.env.BACKEND_URL}/api/dishes`);
+      const res = await axios.get(`${backendUrl}/api/dishes`);
       setDishes(res.data.data);
     } catch (error) {
       console.log(error);
@@ -34,7 +35,7 @@ function Dashboard() {
 
   const togglePublish = async (id) => {
     try {
-      await axios.patch(`${process.env.BACKEND_URL}/api/dishes/${id}`);
+      await axios.patch(`${backendUrl}/api/dishes/${id}`);
     } catch (error) {
       console.log(error);
     }
